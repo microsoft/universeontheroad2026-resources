@@ -6,7 +6,7 @@ We welcome corrections, working resource links, and session recordings, code, an
 
 ## Propose a change
 
-For missing resources, broken links, or suggestions, open an issue describing the session and the requested change. For security concerns, follow [security.md](security.md) instead of opening a public issue.
+For missing resources, broken links, or suggestions, open an issue describing the session and the requested change. For security concerns, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
 ## Submit a pull request
 

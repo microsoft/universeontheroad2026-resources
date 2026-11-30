@@ -14,7 +14,7 @@ To submit a correction or add a resource, follow [contributing.md](contributing.
 
 ## Security concerns
 
-Do not report security concerns publicly. Follow the private reporting guidance in [security.md](security.md).
+Do not report security concerns publicly. Follow the private reporting guidance in [SECURITY.md](SECURITY.md).
 
 ## GitHub product and account support
 

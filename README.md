@@ -55,5 +55,5 @@ See the [Demos & Donuts overview](sessions/demos-and-donuts/README.md) for forma
 ## Contributing, security, and support
 
 - [Contributing](contributing.md): How to submit corrections and session resources.
-- [Security](security.md): How to report security concerns privately.
+- [Security](SECURITY.md): How to report security concerns privately.
 - [Support](support.md): Where to get help with resources and GitHub products.
